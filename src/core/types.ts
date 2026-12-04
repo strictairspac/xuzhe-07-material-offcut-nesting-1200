@@ -13,4 +13,15 @@ export type Parameters = Record<string, InputValue>
 export type Role = 'operator' | 'reviewer' | 'reader'
 export type Snapshot = { id: string; at: string; scenario: string; parameters: Parameters; inputs: string[]; result: Result }
 export type Handoff = { runId: string; at: string; note: string }
-export type State = { items: Item[]; runs: Snapshot[]; handoffs: Handoff[]; role: Role }
+export type PartLabel = {
+  runId: string; partId: string; name: string; group: string
+  base: string; code: string; voided: string[]
+  status: 'unclaimed' | 'claimed'; station?: string; claimedAt?: string
+}
+export type Scan = { id: string; code: string; station: string; at: string }
+export type Rejection = { id: string; code: string; part: string; station: string; reason: string; at: string }
+export type Reprint = { requestId: string; runId: string; partId: string; code: string; at: string }
+export type State = {
+  items: Item[]; runs: Snapshot[]; handoffs: Handoff[]; role: Role
+  labels: PartLabel[]; scans: Scan[]; rejections: Rejection[]; reprints: Reprint[]
+}

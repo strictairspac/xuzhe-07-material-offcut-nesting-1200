@@ -54,6 +54,15 @@ html[data-industry="3"] .hero-figure { background: color-mix(in oklch, var(--acc
 .checklist { max-height: 143px; overflow: auto; padding: 7px 10px; border: 1px solid var(--line); background: var(--bg); margin: 12px 0; }
 .checklist label { display: flex; align-items: center; gap: 7px; padding: 2px 0; font-size: 13px; }
 .result-stack { display: grid; gap: 19px; }
+.handoff-grid { display: grid; gap: 20px; grid-template-columns: minmax(0,1.35fr) minmax(280px,.65fr); align-items: start; margin-top: 20px; }
+.query-field { max-width: 340px; margin-bottom: 12px; }
+.label-code { font-family: var(--code); font-size: 13px; }
+.code-link { background: none; border: none; padding: 0; margin-right: 6px; color: var(--accent); font-size: 12px; text-decoration: underline; cursor: pointer; }
+.code-link:disabled { opacity: .5; cursor: default; }
+.row-actions .small-button + .small-button { margin-left: 6px; }
+.scan-list { list-style: none; padding: 0; margin: 14px 0 0; display: grid; gap: 8px; }
+.scan-list li { display: flex; justify-content: space-between; align-items: center; gap: 10px; border: 1px solid var(--line); background: var(--bg); padding: 8px 10px; }
+.merge-note { margin: 12px 0 0; font-size: 14px; color: var(--good); }
 .run-list { display: grid; gap: 8px; }
 .run-choice { text-align: left; display: grid; gap: 3px; padding: 10px 12px; background: var(--bg); border: 1px solid var(--line); color: var(--fg); }
 .run-choice[aria-pressed=true] { border-left: 4px solid var(--accent); padding-left: 9px; background: var(--panel-strong); }
@@ -68,7 +77,7 @@ html[data-industry="3"] .hero-figure { background: color-mix(in oklch, var(--acc
   .masthead nav { grid-column: 1 / -1; grid-row: 2; justify-content: start; overflow-x: auto; gap: 17px; padding-bottom: 2px; }
   .switch-role { grid-column: 2; grid-row: 1; }
   main { padding: 24px 13px 45px; }
-  .hero, html[data-layout] .hero, .work-grid, .overview-grid { grid-template-columns: minmax(0,1fr); }
+  .hero, html[data-layout] .hero, .work-grid, .overview-grid, .handoff-grid { grid-template-columns: minmax(0,1fr); }
   html[data-layout] .hero-copy { order: -2; padding: 27px 20px; }
   html[data-layout] .hero-figure { border-inline: 0; border-top: 1px solid var(--line); padding: 18px; }
   .page-heading { align-items: start; }
